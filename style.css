@@ -590,7 +590,7 @@ header{
     .navbar { padding: 12px 6%; }
     .nav-links { display:none; } /* hidden by hamburger */
     .hamburger { display:flex; }
-    .home { padding-top: 120px; align-items:flex-start; }
+    .home { padding-top: 70px; align-items:flex-start; }
     .home-content h1 { font-size: 38px; }
     .about-container { gap: 18px; padding: 0 8px; }
     .about-profile img { width:220px; height:220px; }
