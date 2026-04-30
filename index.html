@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <div class="logo">MyPortfolio</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+        </ul>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home" class="home">
+    <div class="home-content">
+        <h1>Hi, I'm <span>Thirumaleshwar Reddy Suram</span></h1>
+        <p>A passionate Web Developer creating modern & engaging web experiences.</p>
+        <a href="#projects" class="btn-home">View My Work</a>
+    </div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about reveal">
+    <div class="about-container about-new">
+
+        <!-- Profile Image Above Text -->
+        <div class="about-profile">
+            <img src="photo_2025-11-20_11-00-51.jpg" alt="Profile Picture">
+        </div>
+
+        <div class="about-content">
+            <h2>About Me</h2>
+
+            <p>Hello! I'm <strong>Thirumaleshwar Reddy Suram</strong>, a Computer Science student from Vaagdevi College of Engineering with a CGPA of 8.91,I am a creative Web Developer with a passion for building smooth, responsive, and visually appealing websites. I enjoy blending clean code with modern design to create user experiences that feel both functional and memorable.</p>
+
+            
+            <p>I have completed a Full Stack Development internship where I worked on frontend, backend, and REST API integration. I am skilled in HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, and MySQL. I also have a strong foundation in programming languages like Java and Python, which enhance my problem-solving and logical thinking abilities. Additionally, I am familiar with tools such as Git, Docker, Postman, and Chrome DevTools. As a fresher, I am eager to start my career, contribute to real-world projects, and continuously improve my technical skills.</p>
+
+            <div class="about-stats">
+                <div class="box">
+                    <h3>0</h3>
+                    <p>Years Experience</p>
+                </div>
+
+                <div class="box">
+                    <h3>6+</h3>
+                    <p>Completed Projects</p>
+                </div>
+
+                <div class="box">
+                    <h3>2+</h3>
+                    <p>Interships completed</p>
+                </div>
+            </div>
+
+            <a href="#projects" class="about-btn">View My Projects</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- PROJECT SECTION -->
+<section id="projects" class="projects">
+    <div class="projects-title">
+        <h2>My Projects</h2>
+        <p>Here are some fictional projects showcasing my creative web development skills.</p>
+    </div>
+
+    <div class="project-container">
+
+       <div class="project-card">
+
+    <div class="project-images">
+        <img src="car user.png" class="active">
+        <img src="car admin.png">
+        <img src="user registration.png">
+    </div>
+
+    <div class="project-controls">
+        <button onclick="prevSlide(this)">◀</button>
+        <button onclick="nextSlide(this)">▶</button>
+    </div>
+
+    <div class="project-info">
+        <h3>DetectDUI - AI-Based Contactless Drink Driving Detection System</h3>
+        <p>DetectDUI is a contactless driver safety system that uses WI-FI signals and steering behavior data with AI to detect intoxication and estimate alcholo levels</p>
+        <a href="#" class="project-btn">View Details</a>
+    </div>
+
+</div>
+
+        <div class="project-card">
+
+    <div class="project-images">
+        <img src="Screenshot (475).png" class="active">
+        <img src="Screenshot (478).png">
+        <img src="Screenshot (477).png">
+    </div>
+
+    <div class="project-controls">
+        <button onclick="prevSlide(this)">◀</button>
+        <button onclick="nextSlide(this)">▶</button>
+    </div>
+
+    <div class="project-info">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio showcasing projects and skills.</p>
+        <a href="#" class="project-btn" onclick="openModal('ecommerce')">View Details</a>
+    </div>
+</div>
+
+       <div class="project-card">
+
+    <div class="project-images">
+        <img src="Screenshot (468).png" class="active">
+        <img src="Screenshot (470).png">
+        <img src="Screenshot (471).png">
+        <img src="Screenshot (472).png">
+        <img src="Screenshot (473).png">
+        <img src="Screenshot (474).png">
+    </div>
+
+    <div class="project-controls">
+        <button onclick="prevSlide(this)">◀</button>
+        <button onclick="nextSlide(this)">▶</button>
+    </div>
+
+    <div class="project-info">
+        <h3>QR Based Car parking system</h3>
+        <p>A digital parking management solution that uses QR scanning to assign spaces, record vehicle timing, and calculate charges automatically</p>
+        <a href="#" class="project-btn" onclick="openModal('portfolio')">View Details</a>
+    </div>
+
+</div>
+
+    </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+    <div class="contact-title">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out for collaborations or just a friendly chat.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <div class="info-box">
+                <h3>Email</h3>
+                <p>thirumaleshwarreddy2004@gmail.com</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Phone</h3>
+                <p>+91 8977132790</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Location</h3>
+                <p>Hanamkonda,Telangana,India</p>
+            </div>
+        </div>
+
+        <form class="contact-form" onsubmit="return validateForm()">
+            <div class="input-group">
+                <input type="text" id="name" placeholder="Your Name">
+            </div>
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Your Email">
+            </div>
+            <div class="input-group">
+                <textarea id="message" placeholder="Your Message" rows="5"></textarea>
+            </div>
+
+            <button type="submit" class="contact-btn">Send Message</button>
+            <p id="form-msg"></p>
+
+            <div class="extra-contacts">
+                <a href="mailto:thirumaleshwarreddy2004@gmail.com" class="extra-link">📩 Email Me</a>
+                <a href="https://wa.me/8977132790" target="_blank" class="extra-link">📱 WhatsApp</a>
+                <a href="https://www.linkedin.com/in/johndoe" target="_blank" class="extra-link">🔗 LinkedIn</a>
+            </div>
+        </form>
+
+    </div>
+</section>
+
+<!-- SCROLL-TO-TOP -->
+<button id="scrollTopBtn">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
